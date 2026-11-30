@@ -1,5 +1,7 @@
 # langgraph-voice-agent-demo
 
+[![tests](https://github.com/ByteTrooper/langgraph-voice-agent-demo/actions/workflows/ci.yml/badge.svg)](https://github.com/ByteTrooper/langgraph-voice-agent-demo/actions/workflows/ci.yml)
+
 A small, runnable example of how a voice or chat agent turn can be structured as a
 [LangGraph](https://github.com/langchain-ai/langgraph) graph: **guardrail → understand → tool → reply**,
 with multi-turn slot filling and replies in the caller's language (English, Hindi, Telugu).
